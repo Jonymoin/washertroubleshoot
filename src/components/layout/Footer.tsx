@@ -9,29 +9,45 @@ export default function Footer() {
       <div className="container mx-auto px-4 md:px-6 pt-16 pb-28 md:pb-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           
-          <div className="space-y-4">
-            <div className="flex items-center gap-2 mb-6">
-              <div className="bg-primary/20 p-2 rounded-lg text-primary">
-                <img
-      src="/logo.webp"
-      alt="Washertroubleshoot SG logo"
-      width={40}
-      height={40}
-      className="w-10 h-10 object-contain"
-      loading="lazy"
-      decoding="async"
-    />
-              </div>
-              <div className="flex flex-col">
-                <span className="font-bold text-xl leading-none text-white tracking-tight">Washertroubleshoot</span>
-                <span className="text-primary font-bold text-xs uppercase tracking-wider">Singapore</span>
-              </div>
-            </div>
-            <p className="text-slate-400 text-sm leading-relaxed">
-              Your reliable neighborhood washing machine repair experts in Singapore. We fix all major brands with transparent pricing and guaranteed workmanship.
-            </p>
-          </div>
-          
+        <div className="space-y-4">
+  <div className="flex items-center gap-2 mb-6">
+    <div className="bg-primary/20 p-2 rounded-lg text-primary">
+      <img
+        src="/logo.webp"
+        alt="Washertroubleshoot SG logo"
+        width={40}
+        height={40}
+        className="w-10 h-10 object-contain"
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+
+    <div className="flex flex-col">
+      <span className="font-bold text-xl leading-none text-white tracking-tight">
+        Washertroubleshoot
+      </span>
+      <span className="text-primary font-bold text-xs uppercase tracking-wider">
+        Singapore
+      </span>
+    </div>
+  </div>
+
+  <div className="space-y-2">
+    <h3 className="text-white font-bold text-base">
+      SHS Engineering Pte. Ltd.
+    </h3>
+
+    <p className="text-slate-400 text-sm leading-relaxed">
+      UEN: 202436115W
+    </p>
+
+    <p className="text-slate-400 text-sm leading-relaxed">
+      11 Sam Leong Road #01-12,
+      Trio, Singapore 207903.
+    </p>
+  </div>
+</div>
           <div>
             <h2 className="text-white font-semibold text-lg mb-6">Quick Links</h2>
             <ul className="space-y-3">
