@@ -142,7 +142,9 @@ export default function About() {
             Don't let laundry pile up. Contact our friendly team today and we'll have your machine running smoothly in no time.
           </p>
           <Button size="lg" className="rounded-full px-8 py-6 text-lg" asChild>
-            <Link href="/contact"   onClick={trackGoogleAdsConversion}
+            <Link href="/contact"   onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
 >Contact Us Today</Link>
           </Button>
         </div>

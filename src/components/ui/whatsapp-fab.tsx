@@ -9,7 +9,9 @@ export default function WhatsAppFab() {
       {/* Call Now Button */}
       <a
         href="tel:+6584130016"
-        onClick={trackGoogleAdsConversion}
+        onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
         aria-label="Call us now"
         className="flex-1 flex items-center justify-center gap-2 rounded-xl text-white bg-gradient-to-r from-red-400 via-red-500 to-red-600 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-cyan-300 dark:focus:ring-cyan-800 shadow-lg shadow-cyan-500/50 dark:shadow-lg dark:shadow-cyan-800/80 font-medium rounded-base text-sm px-4 py-2.5 text-center leading-5"
       >
@@ -22,7 +24,9 @@ export default function WhatsAppFab() {
         href="https://wa.me/6584130016"
         target="_blank"
         rel="noopener noreferrer"
-        onClick={trackGoogleAdsConversion}
+        onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
         aria-label="Chat on WhatsApp"
         className="flex-1 flex items-center justify-center gap-2 rounded-xl bg-[#25D366] px-5 py-3.5 text-white font-semibold shadow-lg transition-all duration-300 hover:bg-[#20bd5a] hover:shadow-xl active:scale-95"
       >

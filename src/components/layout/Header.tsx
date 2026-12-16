@@ -115,7 +115,9 @@ export default function Header() {
                   href="https://wa.me/6584130016"
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={trackGoogleAdsConversion}
+                  onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                 >
                   <MessageCircle className="mr-2 h-4 w-4" />
                   WhatsApp Us
@@ -208,7 +210,9 @@ export default function Header() {
                     href="https://wa.me/6584130016"
                     target="_blank"
                     rel="noopener noreferrer"
-                    onClick={trackGoogleAdsConversion}
+                    onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                   >
                     <MessageCircle className="mr-2 h-5 w-5" />
                     WhatsApp
@@ -223,7 +227,9 @@ export default function Header() {
                 >
                   <a
                     href="tel:+6584130016"
-                    onClick={trackGoogleAdsConversion}
+                    onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                   >
                     <PhoneCall className="mr-2 h-5 w-5" />
                     Call +65 8413 0016

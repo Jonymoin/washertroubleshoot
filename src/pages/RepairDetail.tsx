@@ -127,7 +127,9 @@ Message: ${form.message}` : ""}`;
                   href={`https://wa.me/${waNumber}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  onClick={trackGoogleAdsConversion}
+                  onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                 >
                   <MessageCircle className="mr-2 h-5 w-5" />
                   WhatsApp for a quote
@@ -142,7 +144,9 @@ Message: ${form.message}` : ""}`;
               >
                 <a
                   href="tel:+6584130016"
-                  onClick={trackGoogleAdsConversion}
+                  onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                 >
                   <PhoneCall className="mr-2 h-5 w-5" />
                   Call {phone}

@@ -193,7 +193,9 @@ export default function Services() {
       <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-lime-500 hover:bg-white text-accent-foreground" asChild>
         <a
           href="https://wa.me/6584130016"
-          onClick={trackGoogleAdsConversion}
+          onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
           target="_blank"
           rel="noopener noreferrer"
         >

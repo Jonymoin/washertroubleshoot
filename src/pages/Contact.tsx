@@ -209,7 +209,9 @@ export default function Contact() {
                 href="https://wa.me/6584130016"
                 target="_blank"
                 rel="noopener noreferrer"
-                onClick={trackGoogleAdsConversion}
+                onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                 className="group block"
               >
                 <Card className="border border-white/15 bg-white/10 shadow-xl backdrop-blur-xl transition-all duration-300 hover:bg-white/15">
@@ -238,7 +240,9 @@ export default function Contact() {
               {/* Phone */}
               <a
                 href="tel:+6584130016"
-                onClick={trackGoogleAdsConversion}
+                onClick={() =>
+  trackGoogleAdsConversion("tel:+6584130016")
+}
                 className="group block"
               >
                 <Card className="border border-white/15 bg-white/10 shadow-xl backdrop-blur-xl transition-all duration-300 hover:bg-white/15">
