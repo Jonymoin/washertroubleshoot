@@ -16,6 +16,8 @@ import PrivacyPolicy from "./pages/PrivacyPolicy";
 import TermsAndCondition from "./pages/TermsAndCondition";
 import RepairDetail from "./pages/RepairDetail";
 import { brands, problems } from "./pages/repair-data";
+import AreaDetail from "./pages/AreaDetail";
+import { areas } from "./pages/area-data";
 
 const queryClient = new QueryClient();
 
@@ -59,6 +61,11 @@ function Router() {
         {problems.map((problem) => (
           <Route key={problem.slug} path={`/problems/${problem.slug}`}>
             <RepairDetail entry={problem} kind="problem" />
+          </Route>
+        ))}
+        {areas.map((area) => (
+          <Route key={area.slug} path={`/areas/${area.slug}`}>
+            <AreaDetail area={area} />
           </Route>
         ))}
         <Route component={NotFound} />

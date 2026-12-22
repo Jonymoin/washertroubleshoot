@@ -15,6 +15,7 @@ import {
 } from "@/lib/seo";
 import { brands, problems, findEntry, type RepairEntry } from "@/pages/repair-data";
 import { articles, findArticle } from "@/pages/blog-data";
+import { areas, type Area } from "@/pages/area-data";
 
 /** Optional hand-written meta descriptions where the on-page intro is too long. */
 const descriptionOverrides: Record<string, string> = {
@@ -238,6 +239,24 @@ export function problemSeo(slug: string): SeoConfig {
   return repairEntrySeo(entry, "problem");
 }
 
+export function areaSeo(area: Area): SeoConfig {
+  const path = `/areas/${area.slug}`;
+  const name = `Washing Machine Repair in ${area.name}`;
+  const description = buildDescription(`Washer repair at home in ${area.name}, all major brands.`);
+  return {
+    title: buildTitle(name),
+    description,
+    path,
+    jsonLd: [
+      serviceJsonLd({ name, description: area.intro, path }),
+      breadcrumbListJsonLd([
+        { name: "Home", path: "/" },
+        { name, path },
+      ]),
+    ],
+  };
+}
+
 /** Every indexable route (used by the sitemap + prerenderer). */
 export function getAllRoutes(): SeoConfig[] {
   return [
@@ -245,5 +264,6 @@ export function getAllRoutes(): SeoConfig[] {
     ...articles.map((a) => blogPostSeo(a.slug)!),
     ...brands.map((b) => repairEntrySeo(b, "brand")),
     ...problems.map((p) => repairEntrySeo(p, "problem")),
+    ...areas.map(areaSeo),
   ];
 }

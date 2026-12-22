@@ -437,10 +437,10 @@ const isSubmitting = form.formState.isSubmitting;
                   "Ang Mo Kio", "Bishan", "Toa Payoh", "Serangoon", "Yishun", "Woodlands",
                   "Bukit Batok", "Jurong East", "Clementi", "Queenstown", "Bukit Merah", "Orchard"
                 ].map((area) => (
-                  <div key={area} className="flex items-center gap-2 rounded-lg border border-primary/10 bg-primary/5 px-3 py-2.5 text-sm font-semibold text-slate-700">
+                  <Link key={area} href={`/areas/${area.toLowerCase().replaceAll(" ", "-")}`} className="flex items-center gap-2 rounded-lg border border-primary/10 bg-primary/5 px-3 py-2.5 text-sm font-semibold text-slate-700">
                     <MapPin className="h-4 w-4 shrink-0 text-[#00ff04e0]" />
                     {area}
-                  </div>
+                  </Link>
                 ))}
               </div>
               
