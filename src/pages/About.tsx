@@ -1,7 +1,6 @@
 import { Shield, Award, Users, HeartHandshake } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Link } from "wouter";
-import { trackGoogleAdsConversion } from "@/lib/googleAds";
 import { useSEO } from "@/hooks/useSEO";
 import { staticSeo } from "@/lib/route-seo";
 
@@ -142,9 +141,7 @@ export default function About() {
             Don't let laundry pile up. Contact our friendly team today and we'll have your machine running smoothly in no time.
           </p>
           <Button size="lg" className="rounded-full px-8 py-6 text-lg" asChild>
-            <Link href="/contact"   onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+            <Link href="/contact"
 >Contact Us Today</Link>
           </Button>
         </div>

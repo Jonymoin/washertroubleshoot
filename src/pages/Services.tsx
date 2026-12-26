@@ -1,7 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Wrench, Droplets, AlertTriangle, Disc, DoorOpen, Settings } from "lucide-react";
 import { Link } from "wouter";
-import { trackGoogleAdsConversion } from "@/lib/googleAds";
 import { brands, problems } from "./repair-data";
 import { useSEO } from "@/hooks/useSEO";
 import { staticSeo } from "@/lib/route-seo";
@@ -193,9 +192,7 @@ export default function Services() {
       <Button size="lg" className="rounded-full px-8 py-6 text-lg bg-lime-500 hover:bg-white text-accent-foreground" asChild>
         <a
           href="https://wa.me/6584130016"
-          onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+
           target="_blank"
           rel="noopener noreferrer"
         >

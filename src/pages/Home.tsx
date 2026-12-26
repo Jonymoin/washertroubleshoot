@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { trackGoogleAdsConversion } from "@/lib/googleAds";
 import { useSEO } from "@/hooks/useSEO";
 import { staticSeo } from "@/lib/route-seo";
 
@@ -211,9 +210,7 @@ const isSubmitting = form.formState.isSubmitting;
     href="https://wa.me/6584130016"
     target="_blank"
     rel="noopener noreferrer"
-    onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+
   >
     <span className="relative block overflow-hidden">
       <span className="relative block ">
@@ -223,9 +220,7 @@ const isSubmitting = form.formState.isSubmitting;
   </a>
 </Button>
                 <Button size="lg" variant="outline" className="text-lg px-8 py-6 rounded-full bg-white/10 hover:bg-white/50 text-white border-white/30 backdrop-blur-sm" asChild>
-                  <a href="tel:+6584130016" onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}>
+                  <a href="tel:+6584130016">
                     <PhoneCall className="mr-2 h-5 w-5" />
                     +65 8413 0016
                   </a>
@@ -588,9 +583,7 @@ const isSubmitting = form.formState.isSubmitting;
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="text-lg px-8 py-6 rounded-full bg-black hover:bg-[#0ccaf0e0] text-white shadow-xl border-none" asChild>
-              <a href="https://wa.me/6584130016"   onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+              <a href="https://wa.me/6584130016"
  target="_blank" rel="noopener noreferrer">
                 WhatsApp +65 8413 0016
               </a>
@@ -803,9 +796,7 @@ const isSubmitting = form.formState.isSubmitting;
                                 href="https://wa.me/6584130016"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+
                                 className="group block"
                               >
                                 <Card className="border border-white/15 bg-white/10 shadow-xl backdrop-blur-xl transition-all duration-300 hover:bg-white/15">
@@ -834,9 +825,7 @@ const isSubmitting = form.formState.isSubmitting;
                               {/* Phone */}
                               <a
                                 href="tel:+6584130016"
-                                onClick={() =>
-  trackGoogleAdsConversion("tel:+6584130016")
-}
+
                                 className="group block"
                               >
                                 <Card className="border border-white/15 bg-white/10 shadow-xl backdrop-blur-xl transition-all duration-300 hover:bg-white/15">

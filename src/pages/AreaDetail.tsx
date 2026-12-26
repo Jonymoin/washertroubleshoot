@@ -2,11 +2,8 @@ import { Link } from "wouter";
 import { PhoneCall } from "lucide-react";
 import { useSEO } from "@/hooks/useSEO";
 import { areaSeo } from "@/lib/route-seo";
-import { trackGoogleAdsConversion } from "@/lib/googleAds";
 import { brands, problems } from "./repair-data";
 import { areas, type Area } from "./area-data";
-
-const track = () => trackGoogleAdsConversion("tel:+6584130016");
 
 export default function AreaDetail({ area }: { area: Area }) {
   useSEO(areaSeo(area));
@@ -28,10 +25,10 @@ export default function AreaDetail({ area }: { area: Area }) {
             </h1>
             <p className="mb-8 text-lg text-slate-200 md:text-xl">{area.intro}</p>
             <div className="flex flex-col gap-4 sm:flex-row">
-              <a href={wa} target="_blank" rel="noopener noreferrer" onClick={track} className="rounded-full px-8 py-4 text-center text-lg font-bold" style={accent}>
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="rounded-full px-8 py-4 text-center text-lg font-bold" style={accent}>
                 WhatsApp Us Now
               </a>
-              <a href="tel:+6584130016" onClick={track} className="flex items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-8 py-4 text-lg font-semibold text-white hover:bg-white/25">
+              <a href="tel:+6584130016" className="flex items-center justify-center gap-2 rounded-full border border-white/40 bg-white/10 px-8 py-4 text-lg font-semibold text-white hover:bg-white/25">
                 <PhoneCall className="h-5 w-5" /> +65 8413 0016
               </a>
             </div>
