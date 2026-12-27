@@ -1,7 +1,7 @@
 // Google Ads conversion tracking for Call and WhatsApp clicks.
 // Copy the "send_to" values from: Google Ads > Goals > Conversions > your action > event snippet.
-const CALL_SEND_TO = "AW-18610112742/z_bmCPPH5sOdEOaR_6IF";
-const WHATSAPP_SEND_TO = "AW-18610112742/z_bmCPPH5sOdEOaR_6IF";
+const CALL_SEND_TO = "AW-18610112742/ibMTCNb68tQdEOaR_6lF";
+const WHATSAPP_SEND_TO = "AW-18610112742/ibMTCNb68tQdEOaR_6lF";
 
 export function trackGoogleAdsConversion(type: "call" | "whatsapp") {
   if (typeof window === "undefined") return;
